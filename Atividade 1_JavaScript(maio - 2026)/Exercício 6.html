@@ -1,0 +1,13 @@
+<script>
+    const valor_produto = prompt("Digite o valor total do produto: ") 
+    alert("O valor do produto sem desconto é de: " + valor_produto) 
+
+    const valor_desconto = prompt("Digite o valor com desconto: ") 
+    alert("O valor do produto com desconto é de: " + valor_desconto) 
+
+    let desconto = valor_produto - valor_desconto 
+    alert(" o valor do desconto aplicado é de : " + desconto) 
+
+    let porcentagem_desconto = (desconto / valor_produto) * 100 
+    alert("O valor do desconto em pocentagem é de: " + porcentagem_desconto + "%")
+</script>
